@@ -47,4 +47,20 @@ See the [materials list](Materials-List) for more details.
 
 ## Remote Access
 
-1. Once booted up, the Pi should automatically connect to the Wi-Fi network specified in the OS customization settings. If no Wi-Fi network was specified, an Ethernet cable is required to connect to the Pi.
+Once booted up, the Pi should automatically connect to the Wi-Fi network specified in the OS customization settings. If no Wi-Fi network was specified, an Ethernet cable is required to connect to the Pi.
+
+#### If using Wi-Fi connection
+
+1. With a PC, connect to the Wi-Fi network the Pi is connected to.
+2. Determine the local IP address of the router:
+    * On Windows, open the Command Prompt, and enter `ipconfig`. In the `Wireless LAN adapter Wi-Fi` section, find the address labeled `Default Gateway`.
+    * On macOS, open the Terminal, and enter `netstat -nr | grep default`. Find the address labeled `Default`.
+    * On Linux, open the Terminal, and enter `ip route show default`. Find the address labeled `default via`.
+3. In an internet browser window, enter the local IP address of your router, and log in using the router's username and password.
+4. In the router's web interface, find the network map, which should display the Pi connected remotely. Find the Pi's IP address here.
+
+#### If using direct Ethernet connection
+
+1. Connect the Pi to the PC via an Ethernet cable, using adapters where necessary.
+2. Determine the local IP address of the Pi:
+    * On Windows,
