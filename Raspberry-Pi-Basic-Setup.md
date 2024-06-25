@@ -63,4 +63,8 @@ Once booted up, the Pi should automatically connect to the Wi-Fi network specifi
 
 1. Connect the Pi to the PC via an Ethernet cable, using adapters where necessary.
 2. Determine the local IP address of the Pi:
-    * On Windows,
+    * On Windows, ...
+
+#### Connect (optional)
+
+Once the IP address of the Pi has been found, it can be connected to by opening a terminal (Terminal on macOS/Linux, Command Prompt on Windows) and entering `ssh <Pi username>@<Pi IP address>` (replacing bracketed arguments with your Pi's information), followed by the password for the Pi. However, this connection is not necessary: only the IP address, username, and password of the Pi are needed to [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection).
