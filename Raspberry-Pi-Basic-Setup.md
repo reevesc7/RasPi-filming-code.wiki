@@ -1,5 +1,3 @@
-# Raspberry Pi Basic Setup
-
 For this tutorial, the Raspberry Pi remains headless (i.e., without monitor or keyboard and mouse connected).
 
 Basic setup requires:
