@@ -1,5 +1,3 @@
-# Set Up Easy SSH Connection
-
 While the [basic setup](Raspberry-Pi-Basic-Setup) tutorial covered connecting to the Pi via SSH, the command for doing so requires users to remember and type the IP address, username, and password of the Pi every time they want to connect. This can be quite clunky, especially when connecting to multiple Pis.
 
 This tutorial outlines how to set up a single-click SSH connection using Termius, an application available for Windows, macOS, Linux, Android, and iOS. Termius is an SSH platform which can store and manage IP addresses and login credentials for common SSH connections.
