@@ -67,4 +67,6 @@ Once booted up, the Pi should automatically connect to the Wi-Fi network specifi
 
 #### Connect (optional)
 
-Once the IP address of the Pi has been found, it can be connected to by opening a terminal (Terminal on macOS/Linux, Command Prompt on Windows) and entering `ssh <Pi username>@<Pi IP address>` (replacing bracketed arguments with your Pi's information), followed by the password for the Pi. However, this connection is not necessary: only the IP address, username, and password of the Pi are needed to [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection).
+Once the IP address of the Pi has been found, it can be connected to by opening a terminal (Terminal on macOS/Linux, Command Prompt on Windows) and entering `ssh <Pi username>@<Pi IP address>` (replacing bracketed arguments with your Pi's information), followed by the password for the Pi. However, this connection is not necessary: only the IP address, username, and password of the Pi are needed for the next step.
+
+## Next: [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection).
