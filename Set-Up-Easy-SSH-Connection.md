@@ -4,8 +4,7 @@ This tutorial outlines how to set up a single-click SSH connection using Termius
 
 Setting up easy SSH connection requires:
 * Raspberry Pi with completed [basic setup](Raspberry-Pi-Basic-Setup)
-* PC or other Termius-compatible device, either with Wi-Fi of Ethernet capabilities (internet access is also required for installing Termius)
-* The Wi-Fi or Ethernet local IP address of the Pi (obtained in basic setup)
+* PC or other Termius-compatible device, with either Wi-Fi of Ethernet capabilities (internet access is also required for installing Termius)
 
 ---
 
