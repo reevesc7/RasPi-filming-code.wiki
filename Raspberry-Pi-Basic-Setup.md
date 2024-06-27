@@ -7,7 +7,7 @@ Basic setup requires:
 * micro SD card reader (compatible with the PC you use for setup)
 * Raspberry-Pi-compatible camera module with ribbon cable
 * either a Wi-Fi router or Ethernet cable (with adapters, as needed), depending on whether the final setup will use wired or wireless connections
-* PC, either with Wi-Fi of Ethernet capabilities (internet access is also required for installing Raspberry Pi Imager)
+* PC, with either Wi-Fi of Ethernet capabilities (internet access is also required for installing Raspberry Pi Imager)
 
 It is also recommended to use a case designed for the Pi model you are using, perhaps with a spot to mount the camera module. For more advanced Pi modules, it is recommended to use a fan and heatsinks as well.
 
