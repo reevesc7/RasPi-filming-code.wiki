@@ -15,6 +15,4 @@ Before working with the Raspberry Pi, it must be powered, have an attached camer
 
 ## [Install Video Recording Scripts](Install-Video-Recording-Scripts)
 
-## [Record Videos](Record-Videos)
-
-## [Retrieve Videos](Retrieve-Videos)
+## [Record and Retrieve Videos](Record-and-Retrieve-Videos)
