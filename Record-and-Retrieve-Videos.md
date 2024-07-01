@@ -1,8 +1,11 @@
-Once a Raspberry Pi has been programmed with the scripts in this repository, recording videos over an SSH connection is a simple process.
+Once a Raspberry Pi has been programmed with the scripts in this repository, recording videos over an SSH connection is a simple process. Retrieving videos is also easy, and there are many different methods to do so.
 
 Recording videos remotely requires:
-* Raspberry Pi with [installed video recording scripts](Install-Video-Recording-Scripts).
-* PC, with either Wi-Fi or Ethernet capabilities.
+* Raspberry Pi with [installed video recording scripts](Install-Video-Recording-Scripts)
+* either a Wi-Fi router or Ethernet cable
+* PC, with either Wi-Fi or Ethernet capabilities
+
+Retrieving videos may also require a flash drive, depending on the retrieval method.
 
 ## Record a Video
 
@@ -18,3 +21,23 @@ Recording videos remotely requires:
 
 ## Retrieve Videos
 
+There are several ways to transfer videos from the Pi to another device, some via physical connections, others via remote connections. Physical connections transfer videos faster, and are more recommended for very large video files. Remote connections can be more convenient, especially if the IP address of the Pi is known.
+
+#### Flash Drive (physical)
+
+1. Connect the flash drive to the Pi
+2. Connect to the Pi via SSH (with either Termius ([easy SSH connection](Set-Up-Easy-SSH-Connection)) or the `ssh` command ([basic setup](Raspberry-Pi-Basic-Setup))).
+3. Enter `ls /media/<Pi username>` to display the ID of the connected flash drive.
+4. Enter `ls recordings`, to display all video recordings currently stored on the Pi.
+5. Enter `cp -r recordings /media/<Pi username>/<drive ID>/.` to copy the `recordings` directory to the flash drive.
+6. Enter `ls /media/<Pi username>/<drive ID>/recordings` to verify that all of the video recordings have been copied to the flash drive.
+7. Optionally, enter `rm recordings/*` to delete all of the video recordings from the Pi.
+8. Unplug the flash drive to disconnect it.
+
+#### Secure Copy
+
+1. On a PC, either connect to the same Wi-Fi network as the Pi or connect to the Pi directly via an Ethernet cable.
+2. Open a terminal (Command Prompt on Windows, Terminal on macOS and Linux) and navigate to a directory which the video recordings can be copied to.
+3. Enter `scp -r <Pi username>@<Pi IP address>:~/recordings .` and enter the Pi password when prompted.
+4. Enter `ls recordings` to verify that all of the video recordings have been copied to the PC.
+5. Optionally, the video recordings can later be deleted from the Pi by connecting via SSH and entering `rm recordings/*`.
