@@ -68,4 +68,6 @@ Once booted up, the Pi should automatically connect to the Wi-Fi network specifi
 
 Once the IP address of the Pi has been found, it can be connected to by opening a terminal (Terminal on macOS/Linux, Command Prompt on Windows) and entering `ssh <Pi username>@<Pi IP address>` (replacing bracketed arguments with your Pi's information), followed by the password for the Pi. However, this connection is not necessary: only the IP address, username, and password of the Pi are needed for the next step.
 
+*Note, a Pi can be shut down by entering `sudo shutdown -h now` into an SSH terminal connected to the Pi. Once the lights on the Pi stop blinking, it is safe to cut off power from the Pi. An unpowered Pi can be booted up again by powering it.*
+
 ## Next: [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection).
