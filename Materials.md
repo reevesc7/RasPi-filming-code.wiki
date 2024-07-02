@@ -4,7 +4,7 @@ This list was last updated on 2024-07-02.
 
 ## Basic Raspberry Pi Components
 
-#### Raspberry Pi Zero 2 W
+### Raspberry Pi Zero 2 W
 
 Either:
 * [Vilros Raspberry Pi Zero 2 W Basic Starter Kit](https://vilros.com/products/vilros-raspberry-pi-zero-2-w-basic-starter-kit)
@@ -15,7 +15,7 @@ Or:
     * Any micro-USB power supply rated for DC 5.0 V and at least 2.5 A will work.
 * Raspberry Pi Zero 2 W-compatible case (e.g., [official case](https://vilros.com/products/official-raspberry-pi-zero-w-case)).
 
-#### Raspberry Pi 4
+### Raspberry Pi 4
 
 *The 1 GB RAM version is sufficient for video recording.*
 
