@@ -24,6 +24,8 @@ Setting up easy SSH connection requires:
     * In the `Label` field, enter a recognizable name for the Pi, which will be the name Termius displays for the host profile.
 3. Test the host profile by double clicking on it in the `Hosts` section of the main interface. Termius should open an SSH terminal interface connected to the Pi without requiring a password.
 
+*Note, a Pi can be shut down by entering `sudo shutdown -h now` into an SSH terminal connected to the Pi. Once the lights on the Pi stop blinking, it is safe to cut off power from the Pi. An unpowered Pi can be booted up again by powering it.*
+
 ## Next: [Install Video Recording Scripts](Install-Video-Recording-Scripts)
 
 ## Previous: [Raspberry Pi Basic Setup](Raspberry-Pi-Basic-Setup)
