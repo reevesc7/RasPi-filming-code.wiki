@@ -1,8 +1,9 @@
 This tutorial outlines how to download and install the scripts used for video recording in this repository. Basically, this involves cloning this repository in the home directory of the Pi and then running the `setup.sh` script and following the instructions therein.
 
 Installing the video recording scripts requires:
-* Raspberry Pi with completed [basic setup](Raspberry-Pi-Basic-Setup) and internet access.
-* PC, with either Wi-Fi or Ethernet capabilities.
+* Raspberry Pi with completed [basic setup](Raspberry-Pi-Basic-Setup) and internet access
+* either a Wi-Fi router or Ethernet cable
+* PC, with either Wi-Fi or Ethernet capabilities
 
 ---
 
@@ -10,13 +11,13 @@ Installing the video recording scripts requires:
 
 1. Connect to the Pi via SSH (with either Termius ([easy SSH connection](Set-Up-Easy-SSH-Connection)) or the `ssh` command ([basic setup](Raspberry-Pi-Basic-Setup))).
 2. Enter `cd ~` to navigate to the home directory of the Pi.
-3. Enter `git clone https://github.com/reevesc7/RasPi-filming-code.git`
+3. Enter `git clone https://github.com/reevesc7/RasPi-filming-code.git`.\*
     * Enter `ls` to show the contents of the current (home) directory and ensure that `RasPi-filming-code` appears as a listed sub-directory.
 4. Enter `sh RasPi-filming-code/setup.sh` to run the setup script. The script will prompt the user to create a custom recording command (see steps 2-4 in next section).
 
-#### In Case Pi Does Not Have Internet Connection
+#### \* - In Case Pi Does Not Have Internet Connection
 
-If it is inconvenient or impossible to connect the Pi to the internet, the video recording scripts can be downloaded to a PC with internet connection by entering `git clone https://github.com/reevesc7/RasPi-filming-code.git` in a terminal on the PC while in any directory, then copying the directory to the Pi by entering `scp -r RasPi-filming-code <Pi username>@<Pi IP address>:~/.` and entering the Pi password when prompted. This replaces step 3 above.
+If it is inconvenient or impossible to connect the Pi to the internet, the video recording scripts can be downloaded to a PC with internet connection by entering `git clone https://github.com/reevesc7/RasPi-filming-code.git` in a terminal on the PC while in any directory, then copying the directory to the Pi by entering `scp -r RasPi-filming-code <Pi username>@<Pi IP address>:~/.` and entering the password of the Pi when prompted. This replaces step 3 above.
 
 ## Create Custom Recording Command
 
