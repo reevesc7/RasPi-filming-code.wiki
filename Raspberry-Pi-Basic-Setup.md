@@ -30,8 +30,6 @@ See the [materials list](Materials-List) for more details.
 8. Click `Save`, then `Yes` to apply the OS customization settings, and finally `Yes` to begin installing.
 9. Once the install is finished, disconnect the micro SD card from the PC.
 
-(Images of settings)
-
 ## Assemble and Power the Pi
 
 1. Insert the programmed micro SD card into the port on the Pi, ensuring the metal contacts on the card are facing the metal contacts in the port.
@@ -41,8 +39,6 @@ See the [materials list](Materials-List) for more details.
 5. Thread the the cable through any openings in the case if needed, and attach the camera to the end of the cable, again ensuring that the metal contacts are facing each other and the cable is fully inserted and straight.
 6. Plug the power supply into an electrical socket, and connect it to the Pi's power port (labeled `PWR IN`). If the power supply has a switch or button, ensure it is in the ON position.
 7. The Pi should begin booting up. The LEDs on it will being flashing, and if a fan is connected it should begin spinning.
-
-(Images of assembled Pi)
 
 ## Remote Access
 
