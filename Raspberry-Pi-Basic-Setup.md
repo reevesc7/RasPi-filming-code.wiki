@@ -1,3 +1,8 @@
+[Home](https://github.com/reevesc7/RasPi-filming-code/wiki)<BR>
+Next: [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection)
+
+---
+
 For this tutorial, the Raspberry Pi remains headless (i.e., without monitor or keyboard and mouse connected).
 
 Basic setup requires:
@@ -66,4 +71,6 @@ Once the IP address of the Pi has been found, it can be connected to by opening 
 
 *Note, a Pi can be shut down by entering `sudo shutdown -h now` into an SSH terminal connected to the Pi. Once the lights on the Pi stop blinking, it is safe to cut off power from the Pi. An unpowered Pi can be booted up again by powering it.*
 
-## Next: [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection).
+---
+
+Next: [Set up Easy SSH connection](Set-Up-Easy-SSH-Connection)
