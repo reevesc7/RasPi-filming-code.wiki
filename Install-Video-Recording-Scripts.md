@@ -1,3 +1,9 @@
+[Home](https://github.com/reevesc7/RasPi-filming-code/wiki)<BR>
+Previous: [Set Up Easy SSH Connection](Set-Up-Easy-SSH-Connection)<BR>
+Next: [Record and Retrieve Videos](Record-and-Retrieve-Videos)
+
+---
+
 This tutorial outlines how to download and install the scripts used for video recording in this repository. Basically, this involves cloning this repository in the home directory of the Pi and then running the `setup.sh` script and following the instructions therein.
 
 Installing the video recording scripts requires:
@@ -30,6 +36,6 @@ If it is inconvenient or impossible to connect the Pi to the internet, the video
     * Entering `n` or `no` (or pressing enter without any text input) will not set the new custom recording command to run upon new SSH connections. If there is already another custom recording command which already runs upon SSH connection, it will continue to do so.
     * Entering `c` or `clear` will stop any custom recording command from running upon SSH connection. No recording commands will run automatically when users connect to the Pi via SSH.
 
-## Next: [Record and Retrieve Videos](Record-and-Retrieve-Videos)
+---
 
-## Previous: [Set Up Easy SSH Connection](Set-Up-Easy-SSH-Connection)
+Next: [Record and Retrieve Videos](Record-and-Retrieve-Videos)
