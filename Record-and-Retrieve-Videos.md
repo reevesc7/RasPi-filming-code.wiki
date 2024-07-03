@@ -1,3 +1,8 @@
+[Home](https://github.com/reevesc7/RasPi-filming-code/wiki)<BR>
+Previous: [Install Video Recording Scripts](Install-Video-Recording-Scripts)
+
+---
+
 Once a Raspberry Pi has been programmed with the scripts in this repository, recording videos over an SSH connection is a simple process. Retrieving videos is also easy, and there are many different methods to do so.
 
 Recording videos remotely requires:
@@ -54,5 +59,3 @@ There are several ways to transfer videos from the Pi to another device, some vi
 6. After downloading all desired files, check the `Downloads` directory of the connecting device to ensure the video files have all been copied to the connected device.
 7. In the SSH terminal, press `ctrl + c` to shut down the server on the Pi.
 8. Optionally, enter `rm recordings/*` in the SSH terminal to delete all of the video recordings from the Pi.
-
-## Previous: [Install Video Recording Scripts](Install-Video-Recording-Scripts)
