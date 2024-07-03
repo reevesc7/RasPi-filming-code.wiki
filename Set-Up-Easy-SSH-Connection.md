@@ -1,3 +1,9 @@
+[Home](https://github.com/reevesc7/RasPi-filming-code/wiki)<BR>
+Previous: [Raspberry Pi Basic Setup](Raspberry-Pi-Basic-Setup)<BR>
+Next: [Install Video Recording Scripts](Install-Video-Recording-Scripts)
+
+---
+
 While the [basic setup](Raspberry-Pi-Basic-Setup) tutorial covers connecting to the Pi via SSH, the command for doing so requires users to remember and type the IP address, username, and password of the Pi every time they want to connect. This can be quite clunky, especially when connecting to multiple Pis.
 
 This tutorial outlines how to set up a single-click SSH connection using Termius, an application available for Windows, macOS, Linux, Android, and iOS. Termius is an SSH platform which can store and manage IP addresses and login credentials for common SSH connections.
@@ -26,6 +32,6 @@ Setting up easy SSH connection requires:
 
 *Note, a Pi can be shut down by entering `sudo shutdown -h now` into an SSH terminal connected to the Pi. Once the lights on the Pi stop blinking, it is safe to cut off power from the Pi. An unpowered Pi can be booted up again by powering it.*
 
-## Next: [Install Video Recording Scripts](Install-Video-Recording-Scripts)
+---
 
-## Previous: [Raspberry Pi Basic Setup](Raspberry-Pi-Basic-Setup)
+Next: [Install Video Recording Scripts](Install-Video-Recording-Scripts)
